@@ -6,11 +6,11 @@ I’m interested in **AI agent architecture, Agent Harness engineering, and memo
 
 ### Tech Stack
 
-![Python](assets/badges/python.svg) ![Java](assets/badges/java.svg) ![LangChain](assets/badges/langchain.svg) ![Spring Boot](assets/badges/spring-boot.svg)
+<img src="assets/badges/python.png" alt="Python" width="69" height="22"> <img src="assets/badges/java.png" alt="Java" width="59" height="22"> <img src="assets/badges/langchain.png" alt="LangChain" width="88" height="22"> <img src="assets/badges/spring-boot.png" alt="Spring Boot" width="95" height="22">
 
-![Redis](assets/badges/redis.svg) ![Kafka](assets/badges/kafka.svg) ![Redisson](assets/badges/redisson.svg) ![Nginx](assets/badges/nginx.svg) ![WebSocket](assets/badges/websocket.svg)
+<img src="assets/badges/redis.png" alt="Redis" width="62" height="22"> <img src="assets/badges/kafka.png" alt="Kafka" width="65" height="22"> <img src="assets/badges/redisson.png" alt="Redisson" width="65" height="22"> <img src="assets/badges/nginx.png" alt="Nginx" width="62" height="22"> <img src="assets/badges/websocket.png" alt="WebSocket" width="73" height="22">
 
-![Vue](assets/badges/vue.svg) ![MySQL](assets/badges/mysql.svg) ![SQLite](assets/badges/sqlite.svg) ![FastAPI](assets/badges/fastapi.svg) ![Lua](assets/badges/lua.svg) ![Maven](assets/badges/maven.svg)
+<img src="assets/badges/vue.png" alt="Vue" width="52" height="22"> <img src="assets/badges/mysql.png" alt="MySQL" width="67" height="22"> <img src="assets/badges/sqlite.png" alt="SQLite" width="66" height="22"> <img src="assets/badges/fastapi.png" alt="FastAPI" width="72" height="22"> <img src="assets/badges/lua.png" alt="Lua" width="52" height="22"> <img src="assets/badges/maven.png" alt="Maven" width="67" height="22">
 
 ### Get in Touch
 
