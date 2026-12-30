@@ -24,3 +24,4 @@ I’m interested in **AI agent architecture, Agent Harness engineering, and memo
 ### Get in Touch
 
 [![Email leung0404@outlook.com](https://img.shields.io/badge/leung0404%40outlook.com-0067B8?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:leung0404@outlook.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tommie-liang/)
